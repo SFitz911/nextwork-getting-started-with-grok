@@ -1,0 +1,32 @@
+{
+ "title": "Should I buy these earbuds? (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "Gathering opinions"
+  },
+  {
+   "say": "I'm thinking about buying (made-up) 'Arc Buds 2' earbuds for running. Here are posts I copied:\n1. @runwithrae: 'Arc Buds 2 never fall out on my 10k runs. #ad'\n2. @techtom: 'ANC is weak on the bus, battery 6h as claimed.'\n3. @jogger88: 'Left bud died after 3 months, support was slow.'\n4. @deals_daily: 'Arc Buds 2 40% off today!!' \n5. @mika_k: 'Fit is great, but the case scratches easily.'\nSummarise what people say, with the handle next to each point."
+  },
+  {
+   "heading": "Who to trust"
+  },
+  {
+   "say": "Which posts might be paid or biased, and which claims are only said once?"
+  },
+  {
+   "heading": "A verdict for me"
+  },
+  {
+   "say": "I run 4 times a week, rarely take the bus, and keep earbuds about 2 years. Count repeated points and give a buy / wait / skip verdict."
+  },
+  {
+   "heading": "Comparing rivals"
+  },
+  {
+   "say": "Make an HTML page with a small comparison table: Arc Buds 2 vs two made-up rivals (Pulse Fit, Nimbus Sport) using the same checks: fit, battery, durability, sponsored posts. One html code block."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run.",
+ "artifacts": true
+}
